@@ -23,7 +23,9 @@ parten del repositorio `elquantificador/enighur-quantificador`, copiados sin
 cambios en el análisis. Sin las bases del INEC en `data/raw/`, `MASTER.R` corre
 de punta a punta solo la parte que usa datos versionados (el gráfico 1) y
 compila el PDF con los JSON versionados. La corrida completa con las bases del
-INEC no se verificó al crear este repositorio.
+INEC (ENIGHUR 2024-2025 y 2011-2012, tabulados y ENEMDU 2025) se verificó el
+8 de diciembre de 2026 con `Rscript MASTER.R`: los seis JSON de
+`outputs/observable/`, las tablas y el PDF coinciden con los versionados.
 
 ## Pregunta y alcance
 
