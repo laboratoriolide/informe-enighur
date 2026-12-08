@@ -57,7 +57,7 @@ Según la encuesta, durante 2025#nota(1), el promedio del ingreso monetario de l
 
 El gráfico 1 muestra cómo el ingreso de los hogares se distribuye en diferentes tipos de gasto para el hogar promedio. La gran mayoría de este ingreso se dedica a gasto corriente, con un promedio de \$642 (72,2% del total). El gasto corriente es gasto de "corto plazo"#nota(3). Un pequeño porcentaje se dedica a gasto de no consumo, es decir, impuestos, pensiones alimenticias, matriculaciones y transferencias a otros hogares o instituciones. Entre los dos rubros, el gasto total del hogar promedio llega a \$684, que es el 77% del ingreso mencionado en el título de esta sección. Además, se observa que:
 
-- El componente de mayor peso en el presupuesto de los hogares es el gasto en alimentos y restaurantes: $203 en promedio, lo que representa el 22,8% del ingreso y el 32% del gasto de consumo total. De acuerdo con la teoría económica y la investigación empírica, este alto porcentaje es muy común en países en desarrollo #cita[1]. Como comparación, los hogares canadienses dedicaron el 15,7% de sus gastos a comida en 2023 #cita[2].
+- El componente de mayor peso en el presupuesto de los hogares es el gasto en alimentos y restaurantes: \$203 en promedio, lo que representa el 22,8% del ingreso y el 32% del gasto de consumo total. De acuerdo con la teoría económica y la investigación empírica, este alto porcentaje es muy común en países en desarrollo #cita[1]. Como comparación, los hogares canadienses dedicaron el 15,7% de sus gastos a comida en 2023 #cita[2].
 - La categoría de vivienda y servicios representa un 7,8% del ingreso, seguida de muebles (4,4%) y vestimenta (4,5%). Estos valores, especialmente en dólares, pueden parecer relativamente bajos. Es importante recordar que aquí se promedian hogares rurales y urbanos, por lo que los valores más pequeños de los hogares rurales empujan el promedio hacia abajo.
 - Los hogares han cambiado su forma de gastar, pero no de manera drástica respecto a 2012. El componente que más ha cambiado es el de vivienda y servicios, que en 2025 representa el 10,9% del gasto de consumo del hogar, frente al 7,4% en 2012 (ambas cifras como proporción del gasto de consumo, no del ingreso).
 - El ahorro o diferencia entre ingresos y gastos promedio es de \$205, representando el 23,1% del ingreso#nota(4).
@@ -109,7 +109,7 @@ La gasolina está mucho más concentrada en los hogares de mayores ingresos que 
 
 - Ese rubro representa alrededor de 3,0% del gasto monetario corriente nacional.
 - Entre los hogares más pobres, el gasto promedio apenas llega a \$2,8 al mes y solo 8,8% reporta alguna compra de gasolina.
-- Entre los hogares más ricos, en cambio, el promedio sube a $55,8 y 60,8% de hogares sí registra este gasto.
+- Entre los hogares más ricos, en cambio, el promedio sube a \$55,8 y 60,8% de hogares sí registra este gasto.
 
 #grafico(
   [Gasto mensual promedio en gasolina del hogar por quintil de ingreso],
