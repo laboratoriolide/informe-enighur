@@ -22,11 +22,11 @@
 #let estilo(titulo-corto, cuerpo) = {
   set text(font: "Montserrat", size: 10.5pt, fill: gris-texto, lang: "es", region: "EC")
   set smartquote(enabled: false)
-  set par(leading: 0.54em, spacing: 0.97em)
+  set par(leading: 0.72em, spacing: 1.2em)
   set list(
     marker: box(baseline: -2pt, circle(radius: 2.25pt, fill: azul)),
     body-indent: 7pt,
-    spacing: 0.75em,
+    spacing: 0.9em,
   )
   set page(
     paper: "a4",
@@ -52,7 +52,7 @@
     ],
   )
 
-  show heading: it => block(width: 100%, above: 17pt, below: 8pt, sticky: true)[
+  show heading: it => block(width: 100%, above: 24pt, below: 11pt, sticky: true)[
     #line(length: 100%, stroke: 3pt + rojo)
     #v(6pt)
     #text(size: 15pt, weight: 800, fill: gris-titulo, it.body)

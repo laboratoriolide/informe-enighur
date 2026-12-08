@@ -219,9 +219,8 @@ Las visualizaciones de El Quantificador (#link("https://elquantificador.org/visu
   + Formalmente, gasto en bienes y servicios dedicado a satisfacer necesidades y deseos cotidianos.
   + Cabe recalcar que la ENIGHUR no pregunta directamente sobre el ahorro; es una variable calculada por el autor, restando los agregados y dividiendo para el número de hogares que la encuesta representa. Esta es una práctica común para el análisis de _proporciones_. Para entender mejor las tendencias de los valores en dólares, es mejor utilizar percentiles: el 50% de hogares solo ahorran hasta \$69 mensuales.
 
-  #v(8pt)
-  #text(size: 10.5pt, weight: 700, fill: gris-titulo)[Referencias]
-  #v(2pt)
+  #colbreak(weak: true)
+  #block(sticky: true, below: 2pt, text(size: 10.5pt, weight: 700, fill: gris-titulo)[Referencias])
 
   + World Bank. (s. f.). _Global Consumption Database: What the Data Tell Us_. World Bank. #link("https://datatopics.worldbank.org/consumption/market")
   + Statistics Canada. (2025, mayo 21). _Survey of Household Spending, 2023_. Government of Canada. #link("https://www150.statcan.gc.ca/n1/daily-quotidien/250521/dq250521a-eng.htm")
