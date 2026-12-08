@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Si usas este material, cítalo con estos datos."
+title: "Ingresos y gastos de los ecuatorianos, doce años después"
+type: report
+authors:
+  - family-names: "Sánchez Pazmiño"
+    given-names: "Daniel"
+    affiliation: "Laboratorio de Investigación para el Desarrollo del Ecuador (LIDE)"
+institution:
+  name: "Laboratorio de Investigación para el Desarrollo del Ecuador (LIDE)"
+report-type: "Informe de investigación LIDE"
+url: "https://github.com/laboratoriolide/informe-enighur"
+repository-code: "https://github.com/laboratoriolide/informe-enighur"
+date-released: "2026-10-01"
+license: MIT
+# MIT corresponde al código; consulta LICENSE-content para texto y figuras.
+references:
+  - type: article
+    title: "Ingresos y gastos de los ecuatorianos, doce años después"
+    authors:
+      - family-names: "Sánchez Pazmiño"
+        given-names: "Daniel"
+    url: "https://elquantificador.org/post/economia/2026-06-01-enighur-ingresos-gastos-ecuador/"
+    date-released: "2026-06-05"
+    notes: "Artículo de El Quantificador que este informe adapta."

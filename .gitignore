@@ -1,0 +1,27 @@
+# RStudio y R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+Rplots.pdf
+
+# Datos: las bases del INEC se colocan a mano en data/raw/ y no se versionan.
+data/raw/*
+data/intermediate/*
+data/final/*
+!data/raw/README.md
+!data/intermediate/README.md
+!data/final/README.md
+
+# Excepciones versionadas (ver documentation/ficha.md): extractos de los
+# tabulados del INEC para el gráfico 1, su base procesada y el mapeo propio
+# de categorías de gasto.
+!data/raw/tabulados_enighur_2025/
+!data/intermediate/grafico1_processed.rds
+!data/intermediate/mapeo_categorias_gasto.csv
+
+# Las figuras de trabajo se regeneran con los scripts de R. El informe no
+# las usa: dibuja sus gráficos desde outputs/observable/. El PDF final,
+# outputs/pdf/, se versiona.
+outputs/graphs/*
+!outputs/graphs/README.md
